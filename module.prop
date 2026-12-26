@@ -1,6 +1,6 @@
 id=coloros_startup_manager
 name=ColorOS XML Policy Manager
-version=0.3.20
-versionCode=321
+version=0.3.23
+versionCode=324
 author=酷安@宁愿可靠
 description=ColorOS XML and TXT policy manager with APatch staging and Hybrid Mount integration
