@@ -7,8 +7,7 @@ COSM 是一款用于管理 ColorOS 启动与后台策略配置的 APatch APM 模
 | 项目 | 说明 |
 |---|---|
 | 类型 | APatch APM 模块 （KernelSU部分支持，暂未完全支持）|
-| 目标设备 | OnePlus Ace 5 Pro |
-| 目标系统 | ColorOS 15 |
+| 已完全兼容的系统 | ColorOS 15 |
 | 配置格式 | XML、TXT |
 | 覆盖方式 | Hybrid Mount |
 | 管理界面 | 模块内置 WebUI |
