@@ -92,5 +92,4 @@ XML 解析和 SHA-256 校验用于确认配置结构与文件完整性；ColorOS
 
 - [版本与功能索引](docs/VERSIONS_AND_FEATURES.md)
 - [测试记录](docs/TESTING.md)
-- [GitHub Releases（版本说明与发布文件）](https://github.com/Ing-Collection/COSM/releases)
-- [v0.3.20 SHA-256](checksums/COSM-APM-v0.3.20-apatch.zip.sha256)
+- [GitHub Releases（版本说明与发布文件）](https://github.com/Ing-Collection/COSM/release)
