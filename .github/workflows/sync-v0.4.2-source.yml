@@ -1,4 +1,5 @@
 name: Sync v0.4.2 release source
+# Source package is pinned by SHA-256 to the published stable release.
 
 on:
   push:
